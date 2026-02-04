@@ -1,5 +1,5 @@
 {
-    "name": "iplaygames/api-client",
+    "name": "iplaygames/api-client-php",
     "description": "Universal API for casino operators to access games from multiple providers through a single integration.",
     "keywords": [
         "openapitools",
