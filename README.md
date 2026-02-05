@@ -1,4 +1,4 @@
-# IPlayGamesApiClient
+# IPlayGames API Client (PHP)
 
 Universal API for casino operators to access games from multiple providers through a single integration.
 
@@ -11,23 +11,11 @@ PHP 8.1 and later.
 
 ### Composer
 
-To install the bindings via [Composer](https://getcomposer.org/), add the following to `composer.json`:
+Install via Composer:
 
-```json
-{
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/GIT_USER_ID/GIT_REPO_ID.git"
-    }
-  ],
-  "require": {
-    "GIT_USER_ID/GIT_REPO_ID": "*@dev"
-  }
-}
+```bash
+composer require iplaygames/api-client-php
 ```
-
-Then run `composer install`
 
 ### Manual Installation
 
