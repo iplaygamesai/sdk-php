@@ -61,7 +61,7 @@ class GenerateAWidgetTokenRequest implements ModelInterface, ArrayAccess, \JsonS
         'pool_types' => 'string[]',
         'player_id' => 'string',
         'currency' => 'string',
-        'expires_at' => 'Datetime',
+        'expires_at' => '\DateTime',
         'configuration' => 'object'
     ];
 

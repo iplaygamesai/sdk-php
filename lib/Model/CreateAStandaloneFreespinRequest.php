@@ -62,7 +62,7 @@ class CreateAStandaloneFreespinRequest implements ModelInterface, ArrayAccess, \
         'currency' => 'string',
         'freespin_id' => 'string',
         'freespin_count' => 'int',
-        'freespin_bet_amount' => 'Numeric',
+        'freespin_bet_amount' => 'float',
         'expire_days' => 'int',
         'provider' => 'string'
     ];
@@ -491,7 +491,7 @@ class CreateAStandaloneFreespinRequest implements ModelInterface, ArrayAccess, \
     /**
      * Gets freespin_bet_amount
      *
-     * @return Numeric|null
+     * @return float|null
      */
     public function getFreespinBetAmount()
     {

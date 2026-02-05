@@ -67,7 +67,7 @@ class StartAGameSessionRequest implements ModelInterface, ArrayAccess, \JsonSeri
         'provider' => 'string',
         'freespin_id' => 'string',
         'freespin_count' => 'int',
-        'freespin_bet_amount' => 'Numeric',
+        'freespin_bet_amount' => 'float',
         'expire_days' => 'int',
         'device' => 'string'
     ];
@@ -696,7 +696,7 @@ class StartAGameSessionRequest implements ModelInterface, ArrayAccess, \JsonSeri
     /**
      * Gets freespin_bet_amount
      *
-     * @return Numeric|null
+     * @return float|null
      */
     public function getFreespinBetAmount()
     {
